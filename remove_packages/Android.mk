@@ -25,7 +25,9 @@ LOCAL_OVERRIDES_PACKAGES := \
     TurboPrebuilt \
     WallpaperEmojiPrebuilt-foldable-wallpaper \
     MagicPortraitWallpapers \
-    PixelWallpapers2025 \
+    WallpaperAIPrebuilt_10000372 \
+    WallpaperEffect \
+    SoundAmplifierPrebuilt_v4.91.886631805 \
     UdfpsAnimations \
     UdfpsIcons
 
