@@ -42,6 +42,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
       GoogleDialer \
+      PrebuiltBugle \
       com.google.android.dialer.support
 
 # Bootanimation Resolution
