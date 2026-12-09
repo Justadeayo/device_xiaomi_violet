@@ -198,6 +198,14 @@ SOONG_CONFIG_xiaomiVioletVars += \
 SOONG_CONFIG_xiaomiVioletVars_livedisplay_support_anti_flicker ?= false
 SOONG_CONFIG_xiaomiVioletVars_livedisplay_support_sunlight_enhancement ?= true
 
+# QTI vibrator: route effect streams through the hardware/xiaomi library
+SOONG_CONFIG_NAMESPACES += qti_vibrator
+SOONG_CONFIG_qti_vibrator += \
+    use_effect_stream \
+    effect_lib
+SOONG_CONFIG_qti_vibrator_use_effect_stream ?= true
+SOONG_CONFIG_qti_vibrator_effect_lib ?= libqtivibratoreffect.xiaomi
+
 # Verified Boot
 BOARD_AVB_ENABLE := true
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
