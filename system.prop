@@ -13,9 +13,6 @@ ro.surface_flinger.has_wide_color_display=true
 # FUSE
 persist.sys.fuse.passthrough.enable=true
 
-# Kawase2 Render Engine Blur Algorithm
-debug.renderengine.blur_algorithm=kawase2
-
 # Media
 media.aac_51_output_enabled=true
 media.stagefright.enable-aac=true
@@ -36,3 +33,10 @@ ro.recovery.ui.margin_height=48
 
 # WiFi
 wifi.interface=wlan0
+
+# Compositing / window manager
+debug.performance.tuning=1
+ro.sf.compbypass.enable=1
+windowsmgr.max_events_per_sec=240
+ro.min_pointer_dur=8
+persist.sys.purgeable_assets=1
