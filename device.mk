@@ -239,6 +239,7 @@ PRODUCT_COPY_FILES += \
 
 # ION
 $(call soong_config_set_bool,libion,legacy_impl,true)
+$(call soong_config_set_bool,qti_vibrator,use_effect_stream,true)
 
 # IRSC
 PRODUCT_COPY_FILES += \

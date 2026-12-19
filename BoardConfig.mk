@@ -203,7 +203,6 @@ SOONG_CONFIG_NAMESPACES += qti_vibrator
 SOONG_CONFIG_qti_vibrator += \
     use_effect_stream \
     effect_lib
-SOONG_CONFIG_qti_vibrator_use_effect_stream ?= true
 SOONG_CONFIG_qti_vibrator_effect_lib ?= libqtivibratoreffect.xiaomi
 
 # Verified Boot
