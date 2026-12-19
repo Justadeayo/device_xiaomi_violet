@@ -140,6 +140,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     XiaomiParts
 
+# DerpFest Device Configuration 
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.derpfest.device=violet
+    ro.updater.next_device=violet
+
 # Display
 PRODUCT_PACKAGES += \
     android.hardware.graphics.composer@2.4-service \
