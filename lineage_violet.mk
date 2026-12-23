@@ -16,7 +16,7 @@ $(call inherit-product, device/xiaomi/violet/device.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Inherit MiuiCamera
-$(call inherit-product-if-exists, vendor/MiuiCamera/config.mk)
+$(call inherit-product-if-exists, vendor/miuicamera-violet/xiaomi/xiaomi-vendor.mk)
 
 #DerpFest-AOSP
 DERPFEST_BUILD_TYPE := Official
