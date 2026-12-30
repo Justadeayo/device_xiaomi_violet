@@ -12,37 +12,23 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from violet device
 $(call inherit-product, device/xiaomi/violet/device.mk)
 
-# Inherit some common LineageOS stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common BlissOS stuff.
+$(call inherit-product, vendor/bliss/config/common_full_phone.mk)
 
 # Inherit MiuiCamera
 $(call inherit-product-if-exists, vendor/MiuiCamera/config.mk)
 
-#DerpFest-AOSP
-DERPFEST_BUILD_TYPE := Official
+# Build Configuration 
 TARGET_FACE_UNLOCK_SUPPORTED := true
 TARGET_NOT_USES_BLUR := false
 TARGET_SUPPORTS_QUICK_TAP := true
 TARGET_SUPPORTS_GOOGLE_RECORDER := true
 TARGET_INCLUDE_STOCK_ARCORE := false
 TARGET_SUPPORTS_CALL_RECORDING := true
-TARGET_INCLUDE_ACCORD ?= false
 TARGET_SUPPORTS_OMX_SERVICE := false
 BYPASS_CHARGE_SUPPORTED := true
 TARGET_USES_DOLBY := true
 LINEAGE_VERSION_APPEND_TIME_OF_DAY := true
-
-#GMS
-WITH_GMS := true
-WITH_GAPPS := true
-WITH_GMS_COMMS_SUITE := false
-
-PRODUCT_COPY_FILES += \
-      vendor/pixel/gms/common/proprietary/product/etc/permissions/com.google.android.dialer.support.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.android.dialer.support.xml
-
-PRODUCT_PACKAGES += \
-      GoogleDialer \
-      com.google.android.dialer.support
 
 # Bootanimation Resolution
 TARGET_BOOT_ANIMATION_RES := 1080
@@ -58,7 +44,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     is_expressive_design_enabled=true
 
 # Device identifier. This must come after all inclusions.
-PRODUCT_NAME := lineage_violet
+PRODUCT_NAME := bliss_violet
 PRODUCT_DEVICE := violet
 PRODUCT_BRAND := Xiaomi
 PRODUCT_MODEL := Redmi Note 7 Pro
