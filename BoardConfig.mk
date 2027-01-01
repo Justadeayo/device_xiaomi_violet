@@ -195,7 +195,7 @@ SOONG_CONFIG_NAMESPACES += xiaomiVioletVars
 SOONG_CONFIG_xiaomiVioletVars += \
     livedisplay_support_anti_flicker \
     livedisplay_support_sunlight_enhancement
-SOONG_CONFIG_xiaomiVioletVars_livedisplay_support_anti_flicker ?= false
+SOONG_CONFIG_xiaomiVioletVars_livedisplay_support_anti_flicker ?= true
 SOONG_CONFIG_xiaomiVioletVars_livedisplay_support_sunlight_enhancement ?= true
 
 # QTI vibrator: route effect streams through the hardware/xiaomi library
